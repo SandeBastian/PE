@@ -31,7 +31,12 @@ int main() {
             cont++;
         }
     }
-    cout<<"Mayor digito impar es: "<<mayImp<<endl;
-    cout<<"Numero modificado: "<<newNum<<endl;
+    if (mayImp!=0) {
+        cout<<"Mayor digito impar es: "<<mayImp<<endl;
+        cout<<"Numero modificado: "<<newNum<<endl;
+    }else {
+        cout<<"No hay digitos Impares."<<endl;
+        cout<<"Numero sin modificar: "<<newNum<<endl;
+    }
     return 0;
 }
